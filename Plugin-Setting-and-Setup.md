@@ -16,6 +16,7 @@ Will let choose history records base on if they succeeded or always (or none it 
 ### Print Dialog ###
 use the checkbox to select if to display it.
 and the radio buttons the set a condition for it's appearance.
+![](https://github.com/SM-26/OctoPrint-PrintJobHistory/blob/master/screenshots/PluginSetupWiki-Dialog.png?raw=true)
 
 
 ### Filament tracking ###
